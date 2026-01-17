@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chester James Portfolio - Lesson Gallery</title>
+  <style>
+    /* GLOBAL STYLES */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    :root {
+      --primary-color: #2563eb;
+      --secondary-color: #f3f4f6;
+      --text-color: #1f2937;
+      --accent-color: #f97316;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+      background-color: var(--primary-color);
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #bfdbfe;
+    }
+
+    /* PAGE CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    h1, h2 {
+      color: var(--primary-color);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+
+    /* ---------------------- LESSON GALLERY SPECIFIC DESIGN ---------------------- */
+    .lessons-page {
+      background-color: #ffffff;
+    }
+
+    .lesson-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .lesson-card {
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-left: 4px solid var(--primary-color);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Gradient overlay on hover */
+    .lesson-card::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 0;
+      background: linear-gradient(to top, rgba(37, 99, 235, 0.05), transparent);
+      transition: height 0.3s ease;
+    }
+
+    .lesson-card:hover::after {
+      height: 100%;
+    }
+
+    .lesson-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .lesson-card h3 {
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .lesson-card h3 i {
+      font-size: 1.3rem;
+      color: var(--accent-color);
+    }
+
+    .lesson-card p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      line-height: 1.8;
+    }
+
+    .reference {
+      font-size: 0.85rem;
+      color: #6b7280;
+      padding-top: 1rem;
+      border-top: 1px solid var(--secondary-color);
+      transition: color 0.3s ease;
+    }
+
+    .lesson-card:hover .reference {
+      color: var(--primary-color);
+    }
+
+    .reference a {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+
+    .reference a:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+      }
+      .lesson-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="lessons.html">Lessons</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container lessons-page">
+    <h1>Introduction to Computing - Lesson Gallery</h1>
+    <div class="lesson-grid">
+      <div class="lesson-card">
+        <h3><i>💻</i> Computing Industry</h3>
+        <p> Any goal-oriented action that requires, benefits from, or generates
+Computer equipment is referred to as computing.
+It discusses the usage of technology and its effects on individuals in a
+beneficial way.
+The computing industry refers to a section of any certain company.
+economy that prioritizes research and development in technology,
+manufacturing as well as sales.</p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODAyODkyNDU5OTQ5/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODAyODkyNDU5OTQ5/details</a></div>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>🔬</i> Computing & Other Sciences</h3>
+        <p> produce the desired outcome that is appropriate for any industry.
+On the other hand, science is any collection of knowledge that concentrates on the
+physical universe and its events, which calls for objective
+systematic testing and observations.
+When it comes to doing different tasks, computing is a science in and of itself.
+activities and protocols. Computing in conjunction with other sciences will
+possess greater software applicability across multiple study domains.
+being used now in every industry. The understanding of computing
+and science will have a wider impact on software development.
+for computing to handle any problem that has an answer in
+the different scientific and industrial domains. </p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODAzMTE5Njg1NTM4/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODAzMTE5Njg1NTM4/details</a></div>
+      </div>
+
+
+      <div class="lesson-card">
+        <h3><i>🔧</i> The Computing System</h3>
+        <p> Students are introduced to the computer system in this way.
+As an alternative, pupils who understand its fundamentals
+and ideas will be able to utilize it as a review. </p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODA2MjAyOTQwMDQy/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODA2MjAyOTQwMDQy/details</a></div>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>🔢</i> Number System & Binary Arithmetic</h3>
+        <p> method for expressing, representing, and writing numbers
+using particular guidelines.
+mathematical representation of a certain collection of numbers
+set by using numerals or other symbols on a regular basis.
+provides a way to represent and communicate information.
+in a manner that is simple for people to comprehend and for
+computers for processing.</p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODA3MTQ3MjMyNDQ1/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODA3MTQ3MjMyNDQ1/details  https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODA3ODU0Njc4MTM1/detailshttps://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODAzNTMzMzA2Mjcy/details  </a></div>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>⚙️</i> Digital Logic System</h3>
+        <p> Boolean algebra, named for the English mathematician George Boole, is a branch of
+mathematics that operates on logical values using binary variables. The category of algebra in
+which the variable's values are the truth values, true and false, which are commonly denoted by the digits 1 and 0, respectively.
+Boolean algebra is a branch of mathematics that generally deals with the manipulation of variables that
+can only take two truth values: true and false, which are denoted by the digits 1 and 0, respectively. </p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODExOTg3ODkxNDI0/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/ODExOTg3ODkxNDI0/details</a></div>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>📱</i> Electronic Media</h3>
+        <p> The development of computer technology, including its hardware and software, has significantly altered daily life and the way that tasks are completed with computers and other technologies. It brought about advancements and breakthroughs in the ways that people watch TV and movies, listen to music, communicate, access files, and use technology for leisure.</p>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>🌐</i> The Internet</h3>
+        <p> The internet is a network infrastructure that is used globally. On the internet, there are set rules regarding how
+Communication between computers should be possible. Actually, we can join to this network by utilizing the
+support for network maintenance from Internet service providers. </p>
+        <div class="reference">Reference: <a href="https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/NzkyMzAyNzc4MDEy/details" target="_blank">https://classroom.google.com/c/ODAwNTY2NDQzNDEz/m/NzkyMzAyNzc4MDEy/details</a></div>
+      </div>
+
+      <div class="lesson-card">
+        <h3><i>⚖️</i> Ethics in Computing</h3>
+        <p> encompasses intellectual property rights, data privacy, digital counterfeiting, and professional ethics for IT workers—the responsible use of technology in the modern world. The end </p>
+        <div class="reference">Reference: <a href="https://www.acm.org/code-of-ethics"" target="_blank">ACM Code of Ethics and Professional Conduct</a></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Footer</title>
+    <style>
+        footer {
+            background-color: #0000cd; /* Medium blue; adjust as needed */
+            color: #ffffff; /* White text */
+            text-align: center;
+            padding: 15px 0; /* Vertical padding for spacing */
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Other page content here -->
+    
+    <footer>
+        &copy; 2025 Chester James M. Monleon Portfolio
+    </footer>
+</body>
+</html>

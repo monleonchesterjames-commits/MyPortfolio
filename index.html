@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chester James Portfolio - Home</title>
+  <style>
+    /* GLOBAL STYLES */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    :root {
+      --primary-color: #2563eb;
+      --secondary-color: #f3f4f6;
+      --text-color: #1f2937;
+      --accent-color: #f97316;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+      background-color: var(--primary-color);
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #bfdbfe;
+    }
+
+    /* PAGE CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    h1, h2 {
+      color: var(--primary-color);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+
+    /* ---------------------- HOMEPAGE SPECIFIC DESIGN ---------------------- */
+    .homepage {
+      background: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+    }
+
+    .profile-photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--primary-color);
+      margin: 0 auto 1rem auto;
+      display: block;
+      transition: transform 0.5s ease;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+    }
+
+    .profile-photo:hover {
+      transform: scale(1.05);
+    }
+
+    .bio {
+      font-size: 1.1rem;
+      margin: 1.5rem 0;
+      padding: 0 1rem;
+      text-align: center;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .motto {
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--accent-color);
+      padding: 1.5rem;
+      border-radius: 8px;
+      background-color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      max-width: 600px;
+      margin: 1rem auto;
+      text-align: center;
+    }
+
+    .fun-facts {
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin: 1.5rem auto 0 auto;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .fun-facts h3 {
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .fun-facts ul {
+      list-style: disc;
+      padding-left: 1.5rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .fun-facts:hover {
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="lessons.html">Lessons</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container homepage">
+    <h1>Chester James B. Monleon</h1>
+    <img src="profile photo.jpg" alt="Kathleen Cate's Profile Photo" class="profile-photo">
+    
+    <div class="bio">
+      <h2>About Me</h2>
+      <p> Hello Im Chester you can call me cj if you want im 18 years old from cabcaben and like to play basketball </p>
+    </div>
+
+    <div class="motto">
+      "Do it for the people who wants to see you fail."
+    </div>
+
+    <div class="fun-facts">
+      <h3>Fun Facts</h3>
+      <ul>
+        <li> I say “just five more minutes” at least three times. </li>
+        <li> Playing Basketball
+Playing Billiards
+Playing Mobile Games </li>
+        <li> Hang out with friends </li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Footer</title>
+    <style>
+        footer {
+            background-color: #0000cd; /* Medium blue; adjust as needed */
+            color: #ffffff; /* White text */
+            text-align: center;
+            padding: 15px 0; /* Vertical padding for spacing */
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Other page content here -->
+    
+    <footer>
+        &copy; 2025 Chester James B. Monleon Portfolio
+    </footer>
+</body>
+</html>

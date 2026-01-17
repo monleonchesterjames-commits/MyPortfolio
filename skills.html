@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chester James Portfolio - Skills</title>
+  <style>
+    /* GLOBAL STYLES */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    :root {
+      --primary-color: #2563eb;
+      --secondary-color: #f3f4f6;
+      --text-color: #1f2937;
+      --accent-color: #f97316;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+      background-color: var(--primary-color);
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #bfdbfe;
+    }
+
+    /* PAGE CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    h1, h2 {
+      color: var(--primary-color);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+
+    /* ---------------------- SKILLS PAGE SPECIFIC DESIGN ---------------------- */
+    .skills-page {
+      background-color: #f1f5f9;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .skill-card {
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    /* Color-coded top borders */
+    .skill-card:nth-child(1) {
+      border-top: 4px solid var(--primary-color);
+    }
+
+    .skill-card:nth-child(2) {
+      border-top: 4px solid var(--accent-color);
+    }
+
+    .skill-card:nth-child(3) {
+      border-top: 4px solid #10b981;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(37, 99, 235, 0.1);
+    }
+
+    .skill-card h3 {
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+      text-align: center;
+      border-bottom: 2px solid var(--secondary-color);
+      padding-bottom: 0.5rem;
+    }
+
+    /* TECHNICAL SKILLS - PROGRESS BARS */
+    .tech-skill {
+      margin-bottom: 1rem;
+    }
+
+    .tech-skill label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .progress-bar {
+      height: 15px;
+      background-color: var(--secondary-color);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background-color: var(--primary-color);
+      width: 0;
+      transition: width 0.8s ease-in-out;
+    }
+
+    /* SOFT SKILLS - STAR RATINGS */
+    .soft-skill {
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .stars {
+      color: var(--accent-color);
+      font-size: 1.1rem;
+      transition: transform 0.3s ease;
+    }
+
+    .soft-skill:hover .stars {
+      color: #d97706;
+      transform: scale(1.1);
+      display: inline-block;
+    }
+
+    /* HOBBIES - PROGRESS CIRCLES */
+    .hobby {
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .circles {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .circle {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--secondary-color);
+    }
+
+    .circle.filled {
+      background-color: #10b981;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+  <script>
+    window.onload = () => {
+      const fills = document.querySelectorAll('.progress-fill');
+      fills.forEach(fill => fill.style.width = fill.dataset.progress + '%');
+    };
+  </script>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="lessons.html">Lessons</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container skills-page">
+    <h1>My Skills & Interests</h1>
+    <div class="skills-container">
+      <!-- Technical Skills -->
+      <div class="skill-card">
+        <h3>Technical Skills (5-10)</h3>
+        <div class="tech-skill">
+          <label>HTML <span>8/10</span></label>
+          <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+        </div>
+        <div class="tech-skill">
+          <label>CSS <span>5/10</span></label>
+          <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+        </div>
+        <div class="tech-skill">
+          <label>JavaScript <span>6/10</span></label>
+          <div class="progress-bar"><div class="progress-fill" data-progress="70"></div></div>
+        </div>
+        <div class="tech-skill">
+          <label>C++ <span>5/10</span></label>
+          <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+        </div>
+        <div class="tech-skill">
+          <label>Python <span>5/10</span></label>
+          <div class="progress-bar"><div class="progress-fill" data-progress="70"></div></div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-card">
+        <h3>Soft Skills (Star Rating)</h3>
+        <div class="soft-skill">
+          <span>Communication</span>
+          <span class="stars">★★★☆☆</span>
+        </div>
+        <div class="soft-skill">
+          <span>Teamwork</span>
+          <span class="stars">★★★☆☆</span>
+        </div>
+        <div class="soft-skill">
+          <span>Problem-Solving</span>
+          <span class="stars">★★☆☆☆</span>
+        </div>
+        <div class="soft-skill">
+          <span>Adaptability</span>
+          <span class="stars">★★★★☆</span>
+        </div>
+        <div class="soft-skill">
+          <span>Creativity</span>
+          <span class="stars">★★★☆☆</span>
+        </div>
+      </div>
+
+      <!-- Hobbies & Interests -->
+      <div class="skill-card">
+        <h3>Hobbies & Interests</h3>
+        <div class="hobby">
+          <span>Mobile Games</span>
+          <div class="circles">
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle"></div>
+          </div>
+        </div>
+        <div class="hobby">
+          <span>Basketball</span>
+          <div class="circles">
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle"></div>
+          </div>
+        </div>
+        <div class="hobby">
+          <span>Billiards</span>
+          <div class="circles">
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+          </div>
+        </div>
+        <div class="hobby">
+          <span> Studying Coding</span>
+          <div class="circles">
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle"></div>
+          </div>
+        </div>
+        <div class="hobby">
+          <span> Hang out with friends</span>
+          <div class="circles">
+            <div class="circle filled"></div>
+            <div class="circle filled"></div>
+            <div class="circle filled"></div
+			
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Footer</title>
+    <style>
+        footer {
+            background-color: #0000cd; /* Medium blue; adjust as needed */
+            color: #ffffff; /* White text */
+            text-align: center;
+            padding: 15px 0; /* Vertical padding for spacing */
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Other page content here -->
+    
+    <footer>
+        &copy; 2025 Chester James B. Monleon Portfolio
+    </footer>
+</body>
+</html>
